@@ -4,8 +4,8 @@
 
 # Data Inventory
 
-Dataset:
-Provider:
+Dataset: Zurich Districts
+Provider: 
 Data type:
 Study area fit:
 Time period fit:
