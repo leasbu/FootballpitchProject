@@ -10,3 +10,5 @@ Output/
 .ipynb_checkpoints/
 __pycache__/
 .DS_Store
+# Vexcel (licensed, do not redistribute)
+Notebooks/data/vexcel/
